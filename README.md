@@ -6,7 +6,7 @@ I am testing on Federal Open Market Committee (FOMC) decisions on the federal fu
 
 A quick note: the Federal Reserve issues FOMC statements at 2:00 p.m. EST. I will scrape CME Fedwatch to find the expected outcome at around 1:55 EST in order to be most "up-to-date" on what is expected.
 
-Below is an example:
+# Below is an example
 
 Near 85% probability of 25 bps interest rate hike -> Fed hikes 25 bps (no trade)
 Near 85% probability of 25 bps interest rate hike -> Fed hikes 50 bps (sell or short shares of the S&P)
@@ -14,6 +14,7 @@ Near 85% probability of 25 bps interest rate hike -> Fed cuts 25 bps (buy shares
 
 I will also take into account when no change is made and whether that was expected or not, and vice versa.
 
+# Note
 This is a preliminary general idea of how it will work, the implementation will likely be different and a little more complex as there are varying probabilities for each possible expected outcome.
 
 Markets are supposedly forward looking (I suppose that can be debated), so I will avoid trading when expected outcomes and actual outcomes are in line.
