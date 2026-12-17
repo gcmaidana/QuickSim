@@ -2,7 +2,7 @@
 
 QuickSim is an event-driven algorithm which uses Alpaca API to paper trade on events and Google Gemini to parse and make decisions quickly. 
 
-I am testing on Federal Open Market Committee (FOMC) decisions on the federal funds rate. Decisions will be made quickly upon [press releases](https://www.federalreserve.gov/newsevents/pressreleases.html) by using Google Gemini to parse and make trading decisions. The position size of the trade will take into account expected outcome versus actual outcome. If there is a divergence the trade will execute. The expected outcome will be based upon the target probabilities found on the [CME FedWatch Tool website](https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool)
+I am testing on Federal Open Market Committee (FOMC) decisions on the federal funds rate. Decisions will be made quickly upon [press releases](https://www.federalreserve.gov/newsevents/pressreleases.htm) by using Google Gemini to parse and make trading decisions. The position size of the trade will take into account expected outcome versus actual outcome. If there is a divergence the trade will execute. The expected outcome will be based upon the target probabilities found on the [CME FedWatch Tool website](https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool)
 
 A quick note: the Federal Reserve issues FOMC statements at 2:00 p.m. EST. I will scrape CME Fedwatch to find the expected outcome at around 1:55 EST in order to be most "up-to-date" on what is expected.
 
