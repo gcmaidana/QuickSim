@@ -9,7 +9,9 @@ A quick note: the Federal Reserve issues FOMC statements at 2:00 p.m. EST. I wil
 # Below is an example
 
 Near 85% probability of 25 bps interest rate hike -> Fed hikes 25 bps (no trade)
+
 Near 85% probability of 25 bps interest rate hike -> Fed hikes 50 bps (sell or short shares of the S&P)
+
 Near 85% probability of 25 bps interest rate hike -> Fed cuts 25 bps (buy shares of the S&P)
 
 I will also take into account when no change is made and whether that was expected or not, and vice versa.
