@@ -22,3 +22,5 @@ This is a preliminary general idea of how it will work, the implementation will 
 Markets are supposedly forward looking (I suppose that can be debated), so I will avoid trading when expected outcomes and actual outcomes are in line.
 
 I could add in sentiment analysis by scraping CNBC or Twitter or something of that sort, but I will avoid that for now because it's too much complexity. There's a lot of analysis that could be done with AI as well such as how many dissidents there were or whether the decision was unanimous, etc.
+
+The Fed sometimes gives forward guidance at meetings as well, both at the conference and sometimes in interviews they give to the press on random days. This is important information though hard to programmatically capture for a personal project on a scale this small.
