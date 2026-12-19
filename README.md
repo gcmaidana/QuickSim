@@ -6,6 +6,8 @@ I am testing on Federal Open Market Committee (FOMC) decisions on the federal fu
 
 A quick note: the Federal Reserve issues FOMC statements at 2:00 p.m. EST. I will scrape CME Fedwatch to find the expected outcome at around 1:55 EST in order to be most "up-to-date" on what is expected.
 
+Federal Reserve Meeting dates and listed [on their website](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)
+
 # Below is an example
 
 Near 85% probability of 25 bps interest rate hike -> Fed hikes 25 bps (no trade)
